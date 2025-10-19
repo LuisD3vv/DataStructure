@@ -1,0 +1,2 @@
+Los Lenguajes que usaremos seran unicamente estos dos.
+C++ y C
